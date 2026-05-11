@@ -1,0 +1,179 @@
+:root {
+    --primary-color: #ff4d6d;
+    --secondary-color: #ff8fa3;
+    --glass-bg: rgba(255, 255, 255, 0.25);
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --text-color: #590d22;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+}
+
+
+
+.bg-shapes {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+
+
+.shape {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    animation: float 20s infinite linear;
+}
+
+
+
+#game-stage {
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+.instructions {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+}
+
+
+
+.instructions h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+}
+
+
+
+.score-board {
+    margin-top: 1rem;
+    font-size: 1.5rem;
+}
+
+
+
+.hiding-spots-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+
+
+.hiding-spot {
+    font-size: 3rem;
+    cursor: pointer;
+}
+
+
+
+#envelope-stage {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+.envelope {
+    width: 300px;
+    height: 200px;
+    background: #ff4d6d;
+    border-radius: 10px;
+    position: relative;
+}
+
+
+
+#letter-view {
+    position: fixed;
+    inset: 0;
+    display: none;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.love-letter {
+    background: white;
+    padding: 3rem;
+    border-radius: 10px;
+}
+
+
+
+.pocket {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #ff4d6d;
+    border-radius: 10px;
+}
+
+.flap {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100px;
+    background: #ff8fa3;
+    clip-path: polygon(0 0, 50% 100%, 100% 0);
+}
+
+.seal {
+    position: absolute;
+    top: 75px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2rem;
+}
+
+.open-btn {
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #ff4d6d;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+@keyframes float {
+    0% { transform: translate(0,0); }
+    50% { transform: translate(20px, 40px); }
+    100% { transform: translate(0, 0);}
+}
+

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Envelope</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="bg-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <div id="game-stage">
+    <div class="instructions">
+        <h1><strong>Find my heart</strong></h1>
+
+        <p>
+            <em>
+                I've hidden 3 hearts inside these gifts and surprises
+                <br>
+                Click them to find where my heart lies
+            </em>
+        </p>
+
+        <div class="score-board">
+            Hearts Found: <span id="counter">0</span>/3
+        </div>
+    </div>
+
+    <div class="hiding-spots-container"></div>
+</div>
+
+    <div id="envelope-stage">
+        <div class="envelope-container" id="envelope">
+            <div class="envelope">
+                    <div class="pocket"></div>
+                    <div class="letter-preview"></div>
+                    <div class="flap"></div>
+                    <div class="seal">♡</div>
+            </div>
+        </div>
+
+        <button class="open-btn" onclick="openEnvelope()">OPEN ME ♡ </button>
+    </div>
+
+    <div id="letter-view">
+        <div class="love-letter">
+            <button class="close-btn" onclick="closeLetter()">❌</button>
+            <h2>My Dearest Friend</h2>
+            <p> Just like you found these hidden hearts, You've found the deepest parts of my soul. </p>
+            <p> Every moment with you is a surprise I cherish, a gift I never want to stop opening. </p>
+            <p> Thank you for being my adventure, my comfort & my friend.</p>
+            <p style="text-align: right;"> - Your friend</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+
+</html>
